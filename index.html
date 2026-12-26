@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Namuna Dental</title>
+<meta name="description" content="Stomatologiya klinikasi uchun namuna sayt. Och fonda real ko‘rinishdagi 3D jag‘ modeli: sahifa surilganda kamera yaqinlashadi, implant toj, abatment va titan vintga ajraladi. Tish xaritasida narx hisoblagich va qabulga yozilish bor. Dental clinic website demo in Uzbek with a photoreal scroll-driven implant animation, price calculator and booking.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap">
+<link rel="preload" as="image" href="f/00.webp">
+<style>
+:root{color-scheme:light;--bg:#ebe9e5;--ink:#17181b;--mut:#625f59;--line:#d2cec7;--hot:#c8324a}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2{font-weight:600;line-height:1.05;letter-spacing:-.04em;margin:0;text-wrap:balance}h1{font-size:clamp(40px,6vw,86px)}h2{font-size:clamp(32px,4.6vw,60px)}h3{margin:0;font-size:20px;font-weight:600}p{margin:0}
+.w{max-width:1320px;margin:auto;padding-inline:max(4vw,20px)}button,input,select{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{outline:2px solid var(--hot);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:12px 28px;border:0;border-radius:99px;background:var(--ink);color:#fff;font-weight:600;text-decoration:none;transition:background .25s}.btn:hover{background:var(--hot)}
+.film{position:relative;height:520vh;height:520svh}#st{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:radial-gradient(75% 75% at 62% 48%,#fbfaf8 0,var(--bg) 72%)}
+#cv{position:absolute;display:block;-webkit-mask-image:linear-gradient(90deg,transparent,#000 var(--fd,0%));mask-image:linear-gradient(90deg,transparent,#000 var(--fd,0%))}
+nav{position:absolute;z-index:3;left:0;right:0;top:0}nav .w{display:flex;gap:6px 30px;align-items:center;height:76px}nav b{font-weight:700;font-size:20px;letter-spacing:-.03em;margin-right:auto}nav a:not(.btn){color:inherit;text-decoration:none;font-weight:500;padding:12px 0}nav a:not(.btn):hover{color:var(--hot)}nav .btn{min-height:44px;padding:8px 20px}
+.tx{position:absolute;inset:0;pointer-events:none}.tx .w{position:relative;height:100%}.tx a{pointer-events:auto}
+.c{position:absolute;left:max(4vw,20px);bottom:9vh;max-width:470px;display:grid;gap:20px;justify-items:start;opacity:0;visibility:hidden}.c.a{max-width:680px}.c p{font-size:19px;max-width:38ch;color:#45423d}.c small{font-size:14px;color:var(--mut)}
+.pg{position:absolute;right:max(4vw,20px);bottom:9vh;width:120px;height:2px;background:#bdb8b0}.pg i{display:block;height:2px;background:var(--ink);width:100%;transform-origin:0 0;transform:scaleX(0)}
+section{padding-block:clamp(72px,10vw,150px)}.lead{margin-top:18px;max-width:52ch;color:var(--mut);font-size:19px}.wh{background:#fff}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,8vw,130px);align-items:center;margin-top:48px}.mouth svg{display:block;width:100%;height:auto;max-height:620px}
+.t{cursor:pointer;outline:none}.t path{fill:#fff;stroke:#b8b4ac;stroke-width:1.2;transition:fill .25s}.wh .t path{fill:#f6f5f2}.t:hover path{fill:#e4e0d8!important}.t:focus-visible path{stroke:var(--ink);stroke-width:3}.t .g{stroke:#cbc7bf;stroke-width:1.4;stroke-linecap:round;pointer-events:none}
+.tools button{display:grid;grid-template-columns:14px minmax(0,1fr) auto;gap:18px;align-items:center;text-align:left;width:100%;background:none;border:0;border-top:1px solid var(--line);min-height:70px;padding:10px 0;font-size:20px;color:var(--mut);transition:color .2s}.tools button:last-child{border-bottom:1px solid var(--line)}.tools i{width:14px;height:14px;border-radius:50%;opacity:.45}.tools button[aria-pressed=true],.tools button:hover{color:var(--ink)}.tools button[aria-pressed=true]{font-weight:600}.tools button[aria-pressed=true] i{opacity:1;outline:2px solid var(--ink);outline-offset:3px}.tools b{white-space:nowrap;font-weight:500;font-size:17px}
+.sum{margin-top:32px;display:flex;flex-wrap:wrap;gap:22px;align-items:end;justify-content:space-between}.sum output{display:block;font-weight:600;font-size:clamp(34px,4.6vw,60px);letter-spacing:-.045em;line-height:1.1}.sum small{font-size:15px;color:var(--mut)}
+.steps{list-style:none;margin:56px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,60px)}.steps li{border-top:2px solid var(--ink);padding-top:22px}.steps p{margin-top:10px;color:var(--mut)}
+.faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px clamp(32px,8vw,130px)}details{border-top:1px solid var(--line);padding:22px 0}details:last-child{border-bottom:1px solid var(--line)}summary{font-weight:600;font-size:20px;cursor:pointer;min-height:32px}details p{padding-top:12px;max-width:60ch;color:var(--mut)}
+.book{background:var(--ink);color:#fff}.bk{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.8fr);gap:clamp(40px,8vw,130px);align-items:start;margin-top:48px}form{display:grid;gap:30px}fieldset{border:0;margin:0;padding:0}legend,form label{font-size:15px;padding:0;margin-bottom:12px;display:block}
+.pick{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}.pick button{border:1px solid #5a5b61;background:none;border-radius:10px;min-height:54px;padding:6px 2px;font-weight:500;line-height:1.25;transition:background .2s,color .2s}.pick small{display:block;font-size:13px;opacity:.8}.pick button:hover:not(:disabled){border-color:#fff}.pick button[aria-pressed=true]{background:#fff;color:var(--ink);border-color:#fff}.pick button:disabled{opacity:.4;text-decoration:line-through;cursor:default}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.two input{width:100%;min-height:50px;font-size:20px;border:0;border-bottom:1px solid #7a7b82;background:none;padding:6px 0;border-radius:0}.two input:focus{outline:0;border-color:#fff;box-shadow:0 1px 0 #fff}.two ::placeholder{color:#9a9ba2}.book .btn{background:#fff;color:var(--ink)}.book .btn:hover{background:var(--hot);color:#fff}.book :focus-visible{outline-color:#fff}
+.tg{background:#0e1621;border-radius:22px;padding:18px;box-shadow:0 0 0 1px #ffffff1f}.tg header{font-weight:600;padding-bottom:14px;margin-bottom:16px;border-bottom:1px solid #ffffff1f}.msg{background:#182533;border-radius:14px 14px 14px 4px;padding:12px 16px;white-space:pre-line;overflow-wrap:anywhere;font-size:16px;width:fit-content;max-width:92%}.msg.r{background:#2b5278;border-radius:14px 14px 4px 14px;margin:10px 0 0 auto}[hidden]{display:none!important}.cap{font-size:15px;opacity:.75;margin-top:16px}
+footer{background:var(--ink);color:#fff;border-top:1px solid #ffffff26;padding:32px 0;font-size:15px}footer .w{display:flex;flex-wrap:wrap;gap:8px 40px;justify-content:space-between}
+@media(max-width:820px){#cv{-webkit-mask-image:linear-gradient(0deg,transparent,#000 14%);mask-image:linear-gradient(0deg,transparent,#000 14%)}nav a:not(.btn){display:none}.c{bottom:5vh;right:20px;gap:14px}.c p{font-size:17px}.pg{display:none}.calc,.bk,.faq,.steps{grid-template-columns:minmax(0,1fr)}.pick{grid-template-columns:repeat(3,minmax(0,1fr))}.film{height:440vh;height:440svh}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style></head><body>
+<div class="film" id="film"><div id="st"><canvas id="cv" role="img" aria-label="Pastki jag‘ va tish implantining 3D modeli: toj, abatment va titan vint"></canvas>
+<nav><div class="w"><b>Namuna Dental</b><a href="#narx">Narxlar</a><a href="#savollar">Savollar</a><a class="btn" href="#qabul">Yozilish</a></div></nav>
+<div class="tx"><div class="w">
+<div class="c a"><h1>Yo‘qotilgan tish o‘rniga yangisi</h1><p>Implant qanday ishlashini ko‘ring. Pastga suring.</p><a class="btn" href="#qabul">Qabulga yozilish</a><small>Bu namuna sayt. Klinika, narxlar va aloqa ma’lumotlari o‘ylab topilgan.</small></div>
+<div class="c"><h2>Qaysi biri implant, bilinmaydi</h2><p>Keramik toj qo‘shni tishlarning rangi va shakliga moslab tayyorlanadi.</p></div>
+<div class="c"><h2>Uch qismdan iborat</h2><p>Tashqarida keramik toj, o‘rtada uni ushlab turadigan abatment, pastda titan vint.</p></div>
+<div class="c"><h2>Titan ildiz suyakka birikadi</h2><p>Vint ildiz o‘rnini bosadi, qo‘shni tishlarga tegilmaydi. Birikish odatda bir necha oy davom etadi.</p><a class="btn" href="#narx">Narxini hisoblash</a></div>
+</div><div class="pg"><i id="pg"></i></div></div></div></div>
+<main>
+<section class="wh" id="narx"><div class="w"><h2>Davolanish narxini o‘zingiz hisoblang</h2><p class="lead">Muolajani tanlang, keyin xaritada tishni bosing. Aniq reja shifokor ko‘rigidan keyin yoziladi.</p><div class="calc"><div class="mouth"><svg id="map" viewBox="30 10 340 450" aria-label="Tish xaritasi"></svg></div><div><div class="tools" id="tools"></div><div class="sum"><div><small id="cnt" role="status"></small><output id="tot"></output></div><a class="btn" href="#qabul">Shu reja bilan yozilish</a></div></div></div></div></section>
+<section><div class="w"><h2>Birinchi tashrif</h2><ol class="steps"><li><h3>Ko‘rik</h3><p>Shifokor tishlarni tekshiradi, kerak bo‘lsa rentgen qiladi.</p></li><li><h3>Reja va narx</h3><p>Nima qilinishi va umumiy summani yozma beramiz.</p></li><li><h3>Davolash</h3><p>Faqat siz rozi bo‘lgandan keyin boshlaymiz.</p></li></ol></div></section>
+<section class="wh" id="savollar"><div class="w faq"><h2>Ko‘p so‘raladigan savollar</h2><div><details open><summary>Davolash og‘riydimi?</summary><p>Mahalliy og‘riqsizlantirish qo‘llanadi. Dorilarga allergiyangiz bo‘lsa, shifokorga oldindan ayting.</p></details><details><summary>Implant qancha vaqt oladi?</summary><p>Vint suyakka birikishi uchun odatda bir necha oy kerak, keyin toj qo‘yiladi. Aniq muddatni shifokor rentgendan keyin aytadi.</p></details><details><summary>Bo‘lib to‘lash mumkinmi?</summary><p>Ha, implant uchun to‘lov bosqichlarga bo‘linadi.</p></details><details><summary>Bolalarni qabul qilasizmi?</summary><p>Ha, bolalar uchun alohida qabul vaqtlari bor.</p></details></div></div></section>
+<section class="book" id="qabul"><div class="w"><h2>Qabulga yozilish</h2><div class="bk"><form id="f"><fieldset><legend>Kun</legend><div class="pick" id="days"></div></fieldset><fieldset><legend>Vaqt</legend><div class="pick" id="times"></div></fieldset><div class="two"><div><label for="n" style="margin:0">Ismingiz</label><input id="n" required autocomplete="name"></div><div><label for="p" style="margin:0">Telefon</label><input id="p" type="tel" required autocomplete="tel" placeholder="+998"></div></div><button class="btn">So‘rov yuborish</button><p id="r" role="status"></p></form><div><div class="tg"><header>Klinika Telegrami</header><div class="msg" id="m"></div><div class="msg r" id="ok" hidden>Qabul qilindi, bemorga qo‘ng‘iroq qilamiz</div></div><p class="cap">Har bir so‘rov klinikaning Telegramiga shu ko‘rinishda keladi.</p></div></div></div></section>
+</main><footer><div class="w"><b>Namuna Dental</b><span>Dushanba–shanba, 09:00–18:00</span><span>Toshkent, Namuna ko‘chasi, 1</span><span>+998 00 000 00 00</span></div></footer>
+<script>{
+const $=i=>document.getElementById(i),fmt=n=>n.toString().replace(/\B(?=(\d{3})+$)/g,' ')+' so‘m';
+const T=[['Plomba',350000,'#e8b04a'],['Keramik toj',1200000,'#5b8def'],['Implant va toj',5000000,'#c8324a'],['Olib tashlash',200000,'#8d9099']];
+let S={tool:2,teeth:{5:2,19:0,28:0},day:0,time:3,n:'',p:''};
+const D=['Yak','Du','Se','Chor','Pay','Ju','Sha'],M=['yan','fev','mar','apr','may','iyn','iyl','avg','sen','okt','noy','dek'];
+const days=[];for(let d=new Date(),i=1;days.length<6;i++){const x=new Date(d.getFullYear(),d.getMonth(),d.getDate()+i);if(x.getDay())days.push(x)}
+const times=['09:00','10:00','11:30','14:00','15:30','17:00'],busy=(d,t)=>(d*5+t*3)%7==1;
+// tish xaritasi: 16 ta yuqori, 16 ta pastki
+const W=[30,31,32,25,24,25,22,27];let h='';
+for(let i=0;i<32;i++){const up=i<16,k=i%16,s=k<8?7-k:k-8,side=k<8?-1:1;
+ const a=[8,24,40,55,71,90,110,130][s]*Math.PI/180*.72,rx=150,ry=175,x=200+side*rx*Math.sin(a),y=up?205-ry*Math.cos(a):265+ry*Math.cos(a);
+ const rot=(up?1:-1)*side*Math.atan2(ry*Math.sin(a),rx*Math.cos(a))*180/Math.PI,w=[27,24,25,27,28,35,34,31][s],q=s<3?20:s<5?26:34,m=s>4;
+ h+=`<g class="t" tabindex="0" role="checkbox" data-i="${i}" transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${rot.toFixed(1)})" aria-label="${up?'Yuqori':'Pastki'} ${side<0?'o‘ng':'chap'} ${s+1}-tish"><path d="M${-w/2} 0Q${-w/2} ${-q/2} 0 ${-q/2}Q${w/2} ${-q/2} ${w/2} 0Q${w/2} ${q/2} 0 ${q/2}Q${-w/2} ${q/2} ${-w/2} 0z"/>${m?`<path class="g" style="fill:none" d="M${-w/5} 0H${w/5}M0 ${-q/5}V${q/5}"/>`:s>2?`<path class="g" style="fill:none" d="M${-w/5} 0H${w/5}"/>`:''}</g>`}
+$('map').innerHTML=h+'<text x="200" y="180" text-anchor="middle" font-size="16" font-weight="500" fill="#6a6660">Yuqori jag‘</text><text x="200" y="302" text-anchor="middle" font-size="16" font-weight="500" fill="#6a6660">Pastki jag‘</text>';
+$('tools').innerHTML=T.map((t,i)=>`<button type="button" data-i="${i}"><i style="background:${t[2]}"></i><span>${t[0]}</span><b>${fmt(t[1])}</b></button>`).join('');
+$('days').innerHTML=days.map((d,i)=>`<button type="button" data-i="${i}">${d.getDate()}-${M[d.getMonth()]}<small>${D[d.getDay()]}</small></button>`).join('');
+$('times').innerHTML=times.map((t,i)=>`<button type="button" data-i="${i}">${t}</button>`).join('');
+const plan=()=>T.map((t,i)=>[t[0],Object.values(S.teeth).filter(v=>v===i).length]).filter(x=>x[1]);
+const draw=()=>{
+ document.querySelectorAll('.t').forEach(g=>{const v=S.teeth[g.dataset.i];g.firstChild.style.fill=v==null?'':T[v][2];g.setAttribute('aria-checked',v!=null)});
+ for(const [id,k] of [['tools','tool'],['days','day'],['times','time']])[...$(id).children].forEach((b,i)=>{b.setAttribute('aria-pressed',S[k]===i);if(k=='time')b.disabled=busy(S.day,i)});
+ const v=Object.values(S.teeth),sum=v.reduce((a,i)=>a+T[i][1],0);
+ $('cnt').textContent=v.length?plan().map(x=>`${x[0]}: ${x[1]} ta`).join(', '):'Xaritada tishni bosing';$('tot').textContent=fmt(sum);
+ const d=days[S.day];$('m').textContent=`Yangi so‘rov\n\nIsm: ${S.n||'…'}\nTelefon: ${S.p||'…'}\nVaqt: ${d.getDate()}-${M[d.getMonth()]}, ${S.time==null?'…':times[S.time]}\nReja: ${v.length?plan().map(x=>`${x[0]} × ${x[1]}`).join(', '):'faqat ko‘rik'}${sum?`\nTaxminiy narx: ${fmt(sum)}`:''}`};
+const tap=e=>{const g=e.target.closest('.t');if(!g)return;const i=g.dataset.i;if(S.teeth[i]===S.tool)delete S.teeth[i];else S.teeth[i]=S.tool;draw()};
+$('map').addEventListener('click',tap);$('map').addEventListener('keydown',e=>{if(e.key==' '||e.key=='Enter'){e.preventDefault();tap(e)}});
+for(const [id,k] of [['tools','tool'],['days','day'],['times','time']])$(id).addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;S[k]=+b.dataset.i;if(k=='day'&&busy(S.day,S.time))S.time=times.findIndex((_,i)=>!busy(S.day,i));$('ok').hidden=true;draw()});
+for(const k of ['n','p'])$(k).addEventListener('input',e=>{S[k]=e.target.value;$('ok').hidden=true;draw()});
+$('f').addEventListener('submit',e=>{e.preventDefault();$('ok').hidden=false;$('r').textContent='Rahmat! Bu namuna, shuning uchun so‘rov hech qayerga yuborilmadi.'});
+draw();
+}</script>
+<script>{
+// skroll bilan boshqariladigan 3D render kadrlari
+const N=56,film=document.getElementById('film'),st=document.getElementById('st'),cv=document.getElementById('cv'),x=cv.getContext('2d'),pg=document.getElementById('pg'),C=[...document.querySelectorAll('.c')],R=[[-1,-.5,.10,.17],[.24,.30,.38,.44],[.50,.57,.70,.76],[.82,.89,2,3]],calm=matchMedia('(prefers-reduced-motion:reduce)').matches,F=[];
+let S=0,p=0,cur=-1,on=true,raf=0,last=0;
+const draw=()=>{let i=Math.round(p*(N-1)),d=0;while(d<N&&!(F[i-d]?.ok||F[i+d]?.ok))d++;const f=F[i-d]?.ok?F[i-d]:F[i+d];if(!f||f===cur)return;cur=f;x.clearRect(0,0,S,S);x.drawImage(f,0,0,S,S)};
+const size=()=>{const W=st.clientWidth,H=st.clientHeight,m=W<821,s=m?Math.min(W*1.12,H*.60):Math.min(H*.97,W*.66);cv.style.width=cv.style.height=s+'px';cv.style.left=(m?(W-s)/2:W-s-W*.03)+'px';cv.style.top=(m?H*.075:(H-s)/2+H*.055)+'px';S=cv.width=cv.height=Math.min(900,Math.round(s*Math.min(devicePixelRatio||1,3)));cur=-1;draw()};
+const want=()=>{const r=film.getBoundingClientRect();return Math.max(0,Math.min(1,-r.top/(r.height-st.clientHeight)))};
+const k=(a,b,v)=>Math.max(0,Math.min(1,(v-a)/(b-a)));
+const tick=t=>{raf=0;const dt=Math.min(.05,(t-last)/1000||.016);last=t;const z=want();p+=(z-p)*(calm?1:1-Math.exp(-dt*9));if(Math.abs(z-p)<.0004)p=z;draw();pg.style.transform=`scaleX(${p})`;cv.style.setProperty('--fd',Math.min(1,p/.2)*(innerWidth<821?0:34)+'%');
+ C.forEach((c,i)=>{const [a,b,d,e]=R[i],o=Math.min(k(a,b,p),1-k(d,e,p));c.style.opacity=o;c.style.visibility=o>.01?'visible':'hidden';c.style.transform=calm?'':`translateY(${(1-k(a,b,p))*46-k(d,e,p)*46}px)`});if(p!==z)go()};
+const go=()=>{if(!raf){raf=requestAnimationFrame(tick)}};
+const load=i=>new Promise(r=>{const m=new Image();F[i]=m;m.onload=()=>{(m.decode?m.decode():Promise.resolve()).catch(()=>{}).then(()=>{m.ok=true;draw();r()})};m.onerror=r;m.src='f/'+String(i).padStart(2,'0')+'.webp'});
+(async()=>{await load(0);for(const s of [8,4,2,1]){const L=[];for(let i=0;i<N;i+=s)if(!F[i])L.push(i);L.push(...(F[N-1]?[]:[N-1]));while(L.length)await Promise.all(L.splice(0,6).map(load))}})();
+addEventListener('scroll',go,{passive:true});const ro=new ResizeObserver(()=>{size();go()});ro.observe(st);p=want();go();
+}</script></body></html>
